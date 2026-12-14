@@ -3,46 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ligyb</title>
-    <link rel="icon" type="image/x-icon" href="./src/favicon.ico">
-    <link rel="stylesheet" href="./style.css">
-    <script src="main.js" defer></script>
+    <title data-i18n="title">Ligyb — C# Game &amp; Engine Developer | rpwrn</title>
+    <meta name="description" content="Ligyb (Ligybs) — creator of rpwrn, a 2D space roguelike built with C# and OpenGL. Explore my Unity games, engine work and contributions to Space Station 14." data-i18n="description">
+    <link rel="canonical" href="https://ligyb.is-a.dev/">
+    <link rel="alternate" hreflang="en" href="https://ligyb.is-a.dev/">
+    <link rel="alternate" hreflang="ru" href="https://ligyb.is-a.dev/?lang=ru">
+    <link rel="alternate" hreflang="x-default" href="https://ligyb.is-a.dev/">
 
-    
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ligyb">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://ligyb.is-a.dev/">
+    <meta property="og:title" content="Ligyb — C# Game &amp; Engine Developer | rpwrn" data-i18n="title">
+    <meta property="og:description" content="Ligyb (Ligybs) — creator of rpwrn, a 2D space roguelike built with C# and OpenGL. Explore my Unity games, engine work and contributions to Space Station 14." data-i18n="description">
+    <meta property="og:image" content="https://ligyb.is-a.dev/src/portfolio.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ligyb — C# Game &amp; Engine Developer">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://ligyb.is-a.dev/",
+        "mainEntity": {
+            "@type": "Person",
+            "@id": "https://ligyb.is-a.dev/#about",
+            "name": "Ligyb",
+            "alternateName": ["Ligybs", "Lgibb18", "Ligybss"],
+            "jobTitle": "C# Game & Engine Developer",
+            "image": "https://ligyb.is-a.dev/src/icon.png",
+            "sameAs": ["https://github.com/Lgibb18", "https://t.me/Ligybss"]
+        },
+        "hasPart": {
+            "@type": "VideoGame",
+            "name": "rpwrn",
+            "url": "https://ligyb.is-a.dev/#rpwrn",
+            "author": { "@id": "https://ligyb.is-a.dev/#about" }
+        }
+    }
+    </script>
+
+    <link rel="icon" type="image/x-icon" href="src/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="translations.js" defer></script>
+    <script src="main.js" defer></script>
 </head>
 <body>
+
     <header class="top-panel">
         <a class="ligyb big" href="#about">Ligyb</a>
         <div class="header-actions">
-            <nav class="nav" aria-label="Navigation">
-                <a class="nav-link" href="#about">About</a>
-                <a class="nav-link" href="#experience">Experience</a>
-                <a class="nav-link" href="#projects">Projects</a>
-                <a class="nav-link" href="#skills">Skills</a>
+            <nav class="nav" aria-label="Navigation" data-i18n="navigation">
+                <a class="nav-link" href="#about" data-i18n="about">About</a>
+                <a class="nav-link" href="#experience" data-i18n="experience">Experience</a>
+                <a class="nav-link" href="#projects" data-i18n="projects">Projects</a>
+                <a class="nav-link" href="#skills" data-i18n="skills">Skills</a>
             </nav>
-            <div class="language-switcher" aria-label="Language">
-                <a class="lang selected" id="lang-eng" href="./index.html" lang="en" hreflang="en">EN</a>
-                <a class="lang" id="lang-ru" href="./ru/index.html" lang="ru" hreflang="ru">RU</a>
+            <div class="language-switcher" aria-label="Language" data-i18n="language">
+                <a class="lang selected" id="lang-eng" href="?" lang="en" hreflang="en">EN</a>
+                <a class="lang" id="lang-ru" href="?lang=ru" lang="ru" hreflang="ru">RU</a>
             </div>
         </div>
     </header>
-
     <main class="main">
+
         <section class="about" id="about">
-            <img class="avatar" src="src/icon.png" alt="Avatar">
+            <img class="avatar" src="src/icon.png" alt="Avatar" data-i18n="avatar">
             <div class="about-info">
-                <h1 class="name">Hello, I am <span class="ligyb">Ligyb</span></h1>
-                <p class="role">
-                    C# Software Engineer / Game & Engine Developer
+                <h1 class="name"><span data-i18n="greeting">Hello, I am</span> <span class="ligyb">Ligyb</span></h1>
+                <p class="role" data-i18n="role">
+                    C# Software Engineer / Game &amp; Engine Developer
                 </p>
                 <p class="description">
-                    I build gameplay systems, debugging tools, and rendering features in C#<br>
-                    I've built commercial games in Unity and worked on multiplayer projects
+                    <span data-i18n="intro">I build gameplay systems, debugging tools, and rendering features in C#</span><br>
+                    <span data-i18n="background">I've built commercial games in Unity and worked on multiplayer projects</span>
                 </p>
                 <div class="tags contacts project-links">
-                <a class="tag" href="https://github.com/Lgibb18" target="_blank" rel="noopener noreferrer">Github</a>
+                <a class="tag" href="https://github.com/Lgibb18" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a class="tag" href="https://t.me/Ligybss" target="_blank" rel="noopener noreferrer">Telegram</a>
-                <a class="tag" href="mailto:ligybs@gmail.com?subject=Portfolio%20contact">Email</a>
+                <a class="tag" href="mailto:ligybs@gmail.com?subject=Portfolio%20contact" data-i18n="email">Email</a>
                 <a class="tag"
                    href="https://discord.com/users/574856443581300745"
                    target="_blank"
@@ -52,106 +93,101 @@
             </div>
             </div>
         </section>
-
         <section class="experience" id="experience">
+
             <div class="section-name">
-                <h2>Experience</h2>
+                <h2 data-i18n="experience">Experience</h2>
             </div>
             <div class="experience-list">
+
                 <article class="experience-item">
                     <div class="experience-header">
-                        <h3>Freelance Software Engineer</h3>
-                        <span class="experience-period">2025-<span name="current-year"/></span>
+                        <h3 data-i18n="freelance">Freelance Software Engineer</h3>
+                        <span class="experience-period">2025-<span name="current-year"></span></span>
                     </div>
-                
-                    <p class="experience-company">Self-employed</p>
-                    <p class="description">Developed commercial Unity games from prototype to final build</p>
+                    <p class="experience-company" data-i18n="clients">Self-employed</p>
+                    <p class="description" data-i18n="unity">Developed commercial Unity games from prototype to final build</p>
                     <ul>
-                        <li>Built educational games, platformers, simulators, and adventure games</li>
-                        <li>Integrated external APIs to Unity projects</li>
+                        <li data-i18n="games">Built educational games, platformers, simulators, and adventure games</li>
+                        <li data-i18n="api">Integrated external APIs to Unity projects</li>
                     </ul>
-                
                     <div class="tags">
                          <span class="tag">Unity</span>
                          <span class="tag">C#</span>
-                         <span class="tag">Game Development</span>
+                         <span class="tag" data-i18n="game_dev">Game Development</span>
                     </div>
                 </article>
+
                 <article class="experience-item">
                     <div class="experience-header">
-                        <h3>C# Developer</h3>
-                        <span class="experience-period">2024-<span name="current-year"/></span>
+                        <h3 data-i18n="developer">C# Developer</h3>
+                        <span class="experience-period">2024-<span name="current-year"></span></span>
                     </div>
-                
                     <p class="experience-company">Space Station 14</p>
                     <div class="ss14-projects">
+
                         <article class="ss14-project">
                             <div class="ss14-project-header">
                                 <h4>Sunrise Station</h4>
                                 <span class="work-type">$$</span>
                             </div>
-                        
-                            <p>Server & client systems with shaders, bug fixes, and abuse prevention</p>
-                        
+                            <p data-i18n="sunrise">Server &amp; client systems with shaders, bug fixes, and abuse prevention</p>
                             <div class="ss14-links">
-                                <a href="https://github.com/makura-games/sunrise-station/pull/2652">
+                                <a href="https://github.com/makura-games/sunrise-station/pull/2652" data-i18n="gradients">
                                     Gradient system ↗
                                 </a>
-                                <a href="https://github.com/makura-games/sunrise-station/pull/4695">
+                                <a href="https://github.com/makura-games/sunrise-station/pull/4695" data-i18n="arrivals">
                                     Arrivals fixes ↗
                                 </a>
-                                <a href="https://github.com/makura-games/sunrise-station/pull/4693">
+                                <a href="https://github.com/makura-games/sunrise-station/pull/4693" data-i18n="midi">
                                     MIDI protection ↗
                                 </a>
                             </div>
                         </article>
+
                         <article class="ss14-project">
                             <div class="ss14-project-header">
                                 <h4>Spellward</h4>
                                 <span class="work-type">$$</span>
                             </div>
-                        
-                            <p>Gameplay, ui, player-created content and visual systems</p>
-                        
+                            <p data-i18n="spellward">Gameplay, ui, player-created content and visual systems</p>
                             <div class="ss14-links">
-                                <a href="https://github.com/imperial-space/SW-public/pull/345">
+                                <a href="https://github.com/imperial-space/SW-public/pull/345" data-i18n="paintings">
                                     Paintings ↗
                                 </a>
-                                <a href="https://github.com/imperial-space/SW-public/pull/372">
+                                <a href="https://github.com/imperial-space/SW-public/pull/372" data-i18n="trading">
                                     Trading ↗
                                 </a>
-                                <a href="https://github.com/imperial-space/SW-public/pull/682">
+                                <a href="https://github.com/imperial-space/SW-public/pull/682" data-i18n="sea">
                                     Sea visuals ↗
                                 </a>
-                                <a href="https://github.com/imperial-space/SW-public/pull/256">
+                                <a href="https://github.com/imperial-space/SW-public/pull/256" data-i18n="mobs">
                                     Rideable mobs ↗
                                 </a>
                             </div>
                         </article>
+
                         <article class="ss14-project">
                             <div class="ss14-project-header">
                                 <h4>RobustToolbox</h4>
                                 <span class="work-type">Upstream</span>
                             </div>
-                        
-                            <p>Fixed interactive tags in RichText and OutputPanel</p>
-
+                            <p data-i18n="richtext">Fixed interactive tags in RichText and OutputPanel</p>
                             <div class="ss14-links">
-                                <a href="https://github.com/space-wizards/RobustToolbox/pull/5428">
-                                    Merged PR
+                                <a href="https://github.com/space-wizards/RobustToolbox/pull/5428" data-i18n="merged">
+                                    Merged PR ↗
                                 </a>
                             </div>
                         </article>
                     </div>
-                
                     <div class="tags">
                          <span class="tag">C#</span>
                          <span class="tag">.NET</span>
-                         <span class="tag">Game Development</span>
-                         <span class="tag">Engine Development</span>
+                         <span class="tag" data-i18n="game_dev">Game Development</span>
+                         <span class="tag" data-i18n="engine_dev">Engine Development</span>
                          <span class="tag">ECS</span>
                          <span class="tag">GLSL</span>
-                         <span class="tag">Networking</span>
+                         <span class="tag" data-i18n="networking">Networking</span>
                     </div>
                 </article>
             </div>
@@ -159,86 +195,67 @@
 
         <section  class="projects">
             <div class="section-name">
-                <h2 id="projects">Projects</h2>
+                <h2 id="projects" data-i18n="projects">Projects</h2>
                 </div>
                     <div class="project-list">
-                        <article class="project-item">
+
+                        <article class="project-item" id="rpwrn">
                             <div class="project-top">
                                 <div class="project-top-bg--image">
-                                    <img src="src/rpwrn-background.png" alt="Project Icon">
+                                    <img src="src/rpwrn-background.png" alt="Space scene from rpwrn" data-i18n="rpwrn_alt">
                                 </div>
-
                                 <div class="project-top-line">
                                     <p class="project-path">/wip/rpwrn</p>
                                 </div>
-
-                                <!-- <div class="project-top-content project-top-content--icon">
-                                    <img src="src/rpwrn-background.png" alt="">
-                                </div> -->
                             </div>
                             <div class="project-bottom">
                                 <div class="project-title">rpwrn <span class="project-aftertitle">2026</span></div>
-                                <div class="project-description">A 2D space action roguelike i'm building mostly from scratch<br><br>
-                                    Includes a custom OpenGL renderer, particle system, runtime debug tools, etc.</div>
-
+                                <div class="project-description"><span data-i18n="rpwrn">A 2D space action roguelike i'm building mostly from scratch</span><br><br>
+                                    <span data-i18n="rpwrn_features">Includes a custom OpenGL renderer, particle system, runtime debug tools, etc.</span></div>
                                 <div class="tags">
                                     <span class="tag">C#</span>
                                     <span class="tag">OpenGL</span>
                                     <span class="tag">ImGui</span>
                                 </div>
-                                <!-- <div class="project-links">
-                                    <a href="https://github.com" target="_blank">GitHub</a>
-                                    <a href="https://google.com" target="_blank">Google</a>
-                                </div> -->
                             </div>
                         </article>
+
                         <article class="project-item">
                             <div class="project-top">
                                 <div class="project-top-bg--image">
-                                    <img src="src/ss14-background.png" alt="Project Icon">
+                                    <img src="src/ss14-background.png" alt="Project Icon" data-i18n="ss14_alt">
                                 </div>
-
                                 <div class="project-top-line">
                                     <p class="project-path">/games/ss14</p>
                                 </div>
-
-                                <!-- <div class="project-top-content project-top-content--icon">
-                                    <img src="src/rpwrn-background.png" alt="">
-                                </div> -->
                             </div>
                             <div class="project-bottom">
-                                <div class="project-title">Space Station 14 <span class="project-aftertitle">Contributor</span></div>
-                                <div class="project-description">An active contributor across the Space Station 14 ecosystem, including several popular community forks and RobustToolbox, the custom C# engine behind the game</div>
-
+                                <div class="project-title">Space Station 14 <span class="project-aftertitle" data-i18n="contributor">Contributor</span></div>
+                                <div class="project-description"><span data-i18n="ss14">An active contributor across the Space Station 14 ecosystem, including several popular community forks and RobustToolbox, the custom C# engine behind the game</span></div>
                                 <div class="project-links">
                                     <a href="https://store.steampowered.com/app/1255460/Space_Station_14/" target="_blank">Steam</a>
-                                    <a href="https://github.com/space-wizards/RobustToolbox/pull/5428" target="_blank">RichText fix (PR #5428)</a>
+                                    <a href="https://github.com/space-wizards/RobustToolbox/pull/5428" target="_blank" data-i18n="richtext_link">RichText fix (PR #5428)</a>
                                 </div>
                                 <div class="tags">
                                     <span class="tag">C#</span>
-                                    <span class="tag">Open Source</span>
+                                    <span class="tag" data-i18n="open_source">Open Source</span>
                                 </div>
                             </div>
                         </article>
+
                         <article class="project-item">
                             <div class="project-top">
                                 <div class="project-top-bg--image">
-                                    <img src="src/balls-background.png" alt="Project Icon">
+                                    <img src="src/balls-background.png" alt="Project Icon" data-i18n="balls_alt">
                                 </div>
-
                                 <div class="project-top-line">
                                     <p class="project-path">/engines/balls</p>
                                 </div>
-
-                                <!-- <div class="project-top-content project-top-content--icon">
-                                    <img src="src/rpwrn-background.png" alt="">
-                                </div> -->
                             </div>
                             <div class="project-bottom">
                                 <div class="project-title">Balls Engine <span class="project-aftertitle">2025</span></div>
-                                <div class="project-description">An experimental C# game engine with an ECS, event bus, dependency injection, serialization, reflection and Roslyn source generation<br>
-                                discontinued and reborn into rpwrn</div>
-
+                                <div class="project-description"><span data-i18n="balls">An experimental C# game engine with an ECS, event bus, dependency injection, serialization, reflection and Roslyn source generation</span><br>
+                                <span data-i18n="balls_status">discontinued and reborn into rpwrn</span></div>
                                 <div class="tags">
                                     <span class="tag">C#</span>
                                     <span class="tag">ImGui</span>
@@ -247,151 +264,90 @@
                                     <span class="tag">Box2D</span>
                                     <span class="tag">xUnit</span>
                                 </div>
-                                <!-- <div class="project-links">
-                                    <a href="https://github.com" target="_blank">GitHub</a>
-                                    <a href="https://google.com" target="_blank">Google</a>
-                                </div> -->
                             </div>
                         </article>
+
                         <article class="project-item">
                             <div class="project-top">
                                 <div class="project-top-bg--image">
-                                    <img src="src/ligybsbot.png" alt="Project Icon">
+                                    <img src="src/ligybsbot.png" alt="Project Icon" data-i18n="bot_alt">
                                 </div>
                                 <div class="project-top-bg--gradient">
                                 </div>
-
                                 <div class="project-top-line">
                                     <p class="project-path">/discord/ligybsbot</p>
                                 </div>
-<!-- 
-                                <div class="project-top-content project-top-content--split">
-                                    <div class="split-text">
-                                        <div class="split-title">Ligyb's Bot#9464</div>
-                                        <div class="split-sub">/inventory /ticket /mute /snippet</div>
-                                    </div>
-                                
-                                    <div class="split-icon">
-                                        <img src="src/icon.png" alt="">
-                                    </div>
-                                </div> -->
-
-                                <!-- <div class="project-top-content project-top-content--icon">
-                                    <img src="src/rpwrn-background.png" alt="">
-                                </div> -->
                             </div>
                             <div class="project-bottom">
                                 <div class="project-title">Ligyb's Bot <span class="project-aftertitle">2023-2026</span></div>
-                                <div class="project-description">A verified Discord bot I've been building for my own community since 2023<br>
-                                It supports live module reloading, Git-based updates and dynamic configuration, along with AI chat, moderation tools and a bunch of smaller systems</div>
-
+                                <div class="project-description"><span data-i18n="bot">A verified Discord bot I've been building for my own community since 2023</span><br>
+                                <span data-i18n="bot_features">It supports live module reloading, Git-based updates and dynamic configuration, along with AI chat, moderation tools and a bunch of smaller systems</span></div>
                                 <div class="tags">
                                     <span class="tag">Python</span>
                                     <span class="tag">Disnake</span>
                                     <span class="tag">SQLite</span>
                                 </div>
-                                <!-- <div class="project-links">
-                                    <a href="https://github.com" target="_blank">GitHub</a>
-                                    <a href="https://google.com" target="_blank">Google</a>
-                                </div> -->
                             </div>
                         </article>
+
                         <article class="project-item">
                             <div class="project-top">
                                 <div class="project-top-bg--image">
-                                    <img src="src/space-background.gif" alt="Project Icon">
+                                    <img src="src/space-background.gif" alt="Project Icon" data-i18n="survivor_alt">
                                 </div>
-
                                 <div class="project-top-line">
                                     <p class="project-path">/games/vampirelike</p>
                                 </div>
-
-                                <!-- <div class="project-top-content project-top-content--icon">
-                                    <img src="src/rpwrn-background.png" alt="">
-                                </div> -->
                             </div>
                             <div class="project-bottom">
                                 <div class="project-title">Space Survivor <span class="project-aftertitle">2025</span></div>
-                                <div class="project-description">A Unity vampire-like prototype with modular weapons, item modifiers, enemy waves and black-hole effects<br>
-                                I also built an attribute system for Unity Editor</div>
+                                <div class="project-description"><span data-i18n="survivor">A Unity vampire-like prototype with modular weapons, item modifiers, enemy waves and black-hole effects</span><br>
+                                <span data-i18n="attributes">I also built an attribute system for Unity Editor</span></div>
                                 <div class="project-links">
                                     <a href="https://ligyb.itch.io/space-survivor" target="_blank">Itch</a>
                                 </div>
                                 <div class="tags">
                                     <span class="tag">C#</span>
                                     <span class="tag">Unity</span>
-                                    <span class="tag">Editor tools</span>
+                                    <span class="tag" data-i18n="editor_tools">Editor tools</span>
                                 </div>
                             </div>
                         </article>
+
                         <article class="project-item">
                             <div class="project-top">
                                 <div class="project-top-bg--image">
-                                    <img src="src/nb2-background.png" alt="Project Icon">
+                                    <img src="src/nb2-background.png" alt="Project Icon" data-i18n="sandbox_alt">
                                 </div>
-
                                 <div class="project-top-line">
                                     <p class="project-path">/simulators/nb2</p>
                                 </div>
                             </div>
                             <div class="project-bottom">
                                 <div class="project-title">Untitled sandbox <span class="project-aftertitle">2024</span></div>
-                                <div class="project-description">A small 2D physics sandbox built in Python<br>
-                                It uses component-based objects, Pymunk physics, an inventory UI and an in-game console with debug commands</div>
-
+                                <div class="project-description"><span data-i18n="sandbox">A small 2D physics sandbox built in Python</span><br>
+                                <span data-i18n="sandbox_features">It uses component-based objects, Pymunk physics, an inventory UI and an in-game console with debug commands</span></div>
                                 <div class="project-links">
-                                    <a href="https://github.com/Lgibb18/sandboxing" target="_blank">Github</a>
+                                    <a href="https://github.com/Lgibb18/sandboxing" target="_blank">GitHub</a>
                                 </div>
                                 <div class="tags">
                                     <span class="tag">Python</span>
                                     <span class="tag">Pygame</span>
-                                    <span class="tag">Physics</span>
+                                    <span class="tag" data-i18n="physics">Physics</span>
                                 </div>
                             </div>
                         </article>
-                        <!-- <article class="project-item">
-                            <div class="project-top">
-                                <div class="project-top-bg--gradient">
-                                </div>
-
-                                <div class="project-top-line">
-                                    <p class="project-path">/github/something</p>
-                                </div>
-
-                                <div class="project-top-content project-top-content--code">
-                                    <pre>
-                                        > echo "Hello, World!"
-                                        Hello, World!
-                                    </pre>
-                                </div>
-                            </div>
-                            <div class="project-bottom">
-                                <div class="project-title">Something</div>
-                                <div class="project-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur commodo.</div>
-
-                                <div class="tags">
-                                    <span class="tag">Tag1</span>
-                                    <span class="tag">Tag2</span>
-                                    <span class="tag">Tag3</span>
-                                </div>
-                                <div class="project-links">
-                                    <a href="https://github.com" target="_blank">GitHub</a>
-                                    <a href="https://google.com" target="_blank">Google</a>
-                                </div>
-                            </div>
-                        </article> -->
                     </div>
-                </div>
+
         </section>
 
         <section class="skills" id="skills">
             <div class="section-name">
-                <h2>Skills</h2>
+                <h2 data-i18n="skills">Skills</h2>
             </div>
-        
             <div class="section-panel">
                 <div class="skill-group">
-                    <p class="group-name">Core</p>
+                    <p class="group-name" data-i18n="core">Core</p>
                     <div class="tags">
                         <span class="tag">C#</span>
                         <span class="tag">.NET</span>
@@ -400,20 +356,18 @@
                         <span class="tag">Python</span>
                     </div>
                 </div>
-            
                 <div class="skill-group">
-                    <p class="group-name">Game development</p>
+                    <p class="group-name" data-i18n="game_group">Game development</p>
                     <div class="tags">
-                        <span class="tag">Gameplay systems</span>
+                        <span class="tag" data-i18n="gameplay">Gameplay systems</span>
                         <span class="tag">Unity UI</span>
-                        <span class="tag">2D physics</span>
+                        <span class="tag" data-i18n="physics2d">2D physics</span>
                         <span class="tag">WebGL</span>
                         <span class="tag">RobustToolbox</span>
                     </div>
                 </div>
-            
                 <div class="skill-group">
-                    <p class="group-name">Graphics</p>
+                    <p class="group-name" data-i18n="graphics">Graphics</p>
                     <div class="tags">
                         <span class="tag">OpenGL</span>
                         <span class="tag">GLSL</span>
@@ -421,9 +375,8 @@
                         <span class="tag">ImGui</span>
                     </div>
                 </div>
-            
                 <div class="skill-group">
-                    <p class="group-name">Additional</p>
+                    <p class="group-name" data-i18n="extra">Additional</p>
                     <div class="tags">
                         <span class="tag">HTML</span>
                         <span class="tag">CSS</span>
