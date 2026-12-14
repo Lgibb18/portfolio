@@ -1,7 +1,7 @@
 if (new URLSearchParams(location.search).get("lang") === "ru") {
     const ru = {
-        title: "Ligyb — разработчик игр и движков на C# | rpwrn",
-        description: "Портфолио Ligyb. Разрабатываю космический рогалик rpwrn на C# и OpenGL, делаю игры на Unity и участвую в разработке Space Station 14.",
+        title: "Ligyb — разработчик игр и движков на C#",
+        description: "Пишу игровые системы, инструменты отладки и графику на C#. Делаю игры на Unity и участвую в разработке Space Station 14.",
         navigation: "Навигация",
         about: "Обо мне",
         experience: "Опыт",
