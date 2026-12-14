@@ -26,19 +26,44 @@ html {
 }
 
 @font-face {
-    font-family: 'Martian Mono';
-    src: url('src/MartianMono.ttf') format('truetype');
+    font-family: 'Inter';
+    src: url('src/fonts/InterVariable.woff2') format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('src/fonts/JetBrainsMono-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('src/fonts/JetBrainsMono-Bold.woff2') format('woff2');
+    font-weight: 700;
     font-display: swap;
 }
 
 body {
     margin: 0;
-    font-family: 'Martian Mono', monospace;
+    font-family: 'Inter', system-ui, sans-serif;
     background:
         radial-gradient(circle at top, var(--background-section), transparent 40%),
         linear-gradient(180deg, var(--background) 0%, var(--background-section) 100%);
     color: white;
     min-height: 100vh;
+}
+
+h1, h2, h3, h4,
+.ligyb, .section-name, .project-title, .project-path,
+.split-title, .group-name, .tag, .work-type, pre, code {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.description, .project-description {
+    line-height: 1.55;
 }
 
 .main {
